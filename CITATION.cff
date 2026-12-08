@@ -1,0 +1,27 @@
+cff-version: "1.2.0"
+message: "If you use this code in your research, please cite the paper below."
+title: "MTACP"
+type: "software"
+authors:
+  - family-names: "Ma"
+    given-names: "Xiaodong"
+  - family-names: "Fang"
+    given-names: "Weiwei"
+repository-code: "https://github.com/fangvv/MTACP"
+url: "https://fangvv.github.io/MTACP/"
+preferred-citation:
+  type: "conference-paper"
+  title: "Deep Reinforcement Learning Based Multi-Task Automated Channel Pruning for DNNs"
+  authors:
+    - family-names: "Ma"
+      given-names: "Xiaodong"
+    - family-names: "Fang"
+      given-names: "Weiwei"
+  conference:
+    name: "2023 International Joint Conference on Neural Networks (IJCNN)"
+  year: 2023
+  start: "1"
+  end: "9"
+  doi: "10.1109/ijcnn54540.2023.10191092"
+  publisher:
+    name: "IEEE"

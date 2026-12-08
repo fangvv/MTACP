@@ -243,6 +243,7 @@ If you find MTACP useful or relevant to your project and research, please kindly
     booktitle={2023 International Joint Conference on Neural Networks (IJCNN)},
     pages={1--9},
     year={2023},
+    doi={10.1109/ijcnn54540.2023.10191092},
     organization={IEEE}
 }
 ```
